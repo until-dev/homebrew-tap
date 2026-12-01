@@ -1,15 +1,18 @@
 cask "until" do
   os macos: "darwin-arm64.dmg", linux: "linux-amd64.tar.gz"
 
-  version "0.32.0"
-  sha256 arm:          "d991f2fb1a21c2f39d750072f9d8fbe76ae74eb5ed367a23594223b9f85b1cac",
-         x86_64_linux: "62128c4a781e4e86144914ab49be57005665981dd10fa7be1596f5f6fa504ef7"
+  version "0.33.0"
+  sha256 arm:          "0bb69527d1bae45cf5a46e1046bc16895e784ee43392962f50c06f2c2cb3fce9",
+         x86_64_linux: "d242442317ef05e79c4901d372dff6a2e8d790c4a14d87c6a3010a6799fb84d0"
 
   on_macos do
     depends_on arch: :arm64
 
     app "untl-desktop.app"
     binary "#{appdir}/untl-desktop.app/Contents/Resources/bin/untl"
+    bash_completion "#{appdir}/untl-desktop.app/Contents/Resources/bin/completions/untl.bash", target: "untl"
+    zsh_completion "#{appdir}/untl-desktop.app/Contents/Resources/bin/completions/_untl"
+    fish_completion "#{appdir}/untl-desktop.app/Contents/Resources/bin/completions/untl.fish"
 
     # The app is signed, notarized and checksum-verified, so skip the
     # "downloaded from the internet" prompt on first launch. Clear the flag on
@@ -26,6 +29,9 @@ cask "until" do
 
     app_image "untl-desktop.AppImage"
     binary "untl"
+    bash_completion "completions/untl.bash", target: "untl"
+    zsh_completion "completions/_untl"
+    fish_completion "completions/untl.fish"
 
     zap trash: "~/.config/untl-desktop"
   end
