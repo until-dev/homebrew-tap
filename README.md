@@ -4,29 +4,9 @@ Public Homebrew tap for [Until](https://until.dev): one cask, `until`, that inst
 
 ## Install
 
-On macOS Apple Silicon or Linux x86_64, trust the cask, then install it. Homebrew loads casks from taps other than its own only once you trust them:
-
-```bash
-brew trust --cask until-dev/tap/until
-brew install --cask until-dev/tap/until
-```
-
-On macOS this installs `untl-desktop.app` in `/Applications` and links the `untl` CLI bundled inside the app onto your PATH. On Linux it installs `untl-desktop.AppImage` in `~/Applications`, with a menu entry that opens `until://` links, and links the `untl` CLI from the same build onto your PATH. Either way the app and the CLI are always the same version.
-
-On Linux you can instead install the `until` package (CLI and desktop app) from the public Cloudsmith repository [`overmind/until`](https://cloudsmith.io/~overmind/repos/until/). For a CLI-only install, download `untl-linux-amd64` from this tap's [releases](https://github.com/until-dev/homebrew-tap/releases) and verify it against `SHA256SUMS`.
+The [latest release](https://github.com/until-dev/homebrew-tap/releases/latest) lists how to install Until on macOS, Linux, and Windows with WSL2. Releases marked as prereleases are release candidates, and list how to install the preview instead.
 
 The macOS DMG and the Linux tarball are copied byte-for-byte from the Until release, and their checksums are recorded in the cask.
-
-## Preview
-
-Release candidates are published to a separate cask, `until@preview`, so they never reach the `until` cask. It conflicts with `until`, so uninstall one before you install the other:
-
-```bash
-brew trust --cask until-dev/tap/until@preview
-brew install --cask until-dev/tap/until@preview
-```
-
-On Linux you can instead add the preview repository [`overmind/until-preview`](https://cloudsmith.io/~overmind/repos/until-preview/) alongside `overmind/until`. Your package manager then installs the highest `until` version from either, so you move to the stable release once it is newer than your candidate. The tap's releases marked as prereleases are candidates.
 
 ## Distribution terms
 
