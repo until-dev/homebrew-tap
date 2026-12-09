@@ -4,7 +4,7 @@ Public Homebrew tap for [Until](https://until.dev): one cask, `until`, that inst
 
 ## Install
 
-The [latest release](https://github.com/until-dev/homebrew-tap/releases/latest) lists how to install Until on macOS, Linux, and Windows with WSL2. Releases marked as prereleases are release candidates, and list how to install the preview instead.
+The [latest release](https://github.com/until-dev/homebrew-tap/releases/latest) lists how to install Until on macOS, Linux and Windows 11. Releases marked as prereleases are release candidates, and list how to install the preview instead.
 
 The macOS DMG and the Linux tarball are copied byte-for-byte from the Until release, and their checksums are recorded in the cask.
 
