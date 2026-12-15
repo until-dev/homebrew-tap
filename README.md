@@ -8,9 +8,9 @@ The [latest release](https://github.com/until-dev/homebrew-tap/releases/latest) 
 
 The macOS DMG and the Linux tarball are copied byte-for-byte from the Until release, and their checksums are recorded in the cask.
 
-## Distribution terms
+## Licence
 
-Download URLs in this tap's [releases](https://github.com/until-dev/homebrew-tap/releases) mirror the assets of each Until release. **Licence terms for redistributing the CLI and desktop app are pending legal sign-off** (see PLAN-217). Until those terms are published here, treat these binaries as early-access builds for invited testers only.
+Until is free to use under the [Until Free License](https://until.dev/license). Every download carries its text: `LICENSE.txt` in each release, beside the app in the macOS DMG and the Linux tarball, and inside the installed app.
 
 ## Maintainers
 
