@@ -1,9 +1,9 @@
 cask "until" do
   os macos: "darwin-arm64.dmg", linux: "linux-amd64.tar.gz"
 
-  version "0.37.0"
-  sha256 arm:          "f04c6d05a88af7f52e8550ceabbead0f03c8ae0649c045ac92e90324900d41a6",
-         x86_64_linux: "0065c8ca8169591477289814abc216758ecd641d9e18c41f3868f707c408f0d7"
+  version "0.38.0"
+  sha256 arm:          "3e6248cb0faa43e4a5e491cfdcbbc1b972f211662e229927441b0732a5461a81",
+         x86_64_linux: "b164f749f8c3dd8ce505a866cf58f4c759fd70d23b660f4d647f17923e9f5fed"
 
   on_macos do
     depends_on arch: :arm64
@@ -53,5 +53,8 @@ cask "until" do
     To get started from the command line, run:
 
         $ untl
+
+    Until is free to use under the Until Free License:
+    https://until.dev/license
   EOS
 end
