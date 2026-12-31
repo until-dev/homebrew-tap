@@ -1,9 +1,9 @@
 cask "until" do
   os macos: "darwin-arm64.dmg", linux: "linux-amd64.tar.gz"
 
-  version "0.41.0"
-  sha256 arm:          "c4b499027eb8118f2a4196356bc645bad44d0cb66e9fc80a207da914af646977",
-         x86_64_linux: "84e818c51d808a97ea582bcb482df88e871c62476732e259794e688d11acb7b2"
+  version "0.42.0"
+  sha256 arm:          "af3a9213cdc2a2c212bf20a2aa7c7db747ba124cb45ec4bf6aad6cd51233a1e2",
+         x86_64_linux: "bbf425e4970eca8395872ec968fac7c0ba78acf671d3fd7e1ad92afa06e82bff"
 
   on_macos do
     depends_on arch: :arm64
