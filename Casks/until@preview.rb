@@ -1,9 +1,9 @@
 cask "until@preview" do
   os macos: "darwin-arm64.dmg", linux: "linux-amd64.tar.gz"
 
-  version "0.42.0-rc.1"
-  sha256 arm:          "3c6fa460c47848e3a4290812726a48c2c26540cacdf86273ae73ad767ad5693b",
-         x86_64_linux: "1baabd3f0fc2f15a9e6dbf320a293b2068bb166fbe77a77f0905c262d558eeda"
+  version "0.42.0-rc.2"
+  sha256 arm:          "7e5413544bbb3f41966e88d8dfd376ca4f23393199b34ce8279e88a1e29f39eb",
+         x86_64_linux: "588f515e349fb598473d7514639a9822e181b00df062563d60ab38e4f485eeb0"
 
   on_macos do
     depends_on arch: :arm64
